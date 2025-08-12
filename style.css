@@ -1,0 +1,100 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  background: linear-gradient(to right, #1f1f1f, #2f2f2f);
+  color: #fff;
+  font-family: 'Segoe UI', sans-serif;
+  text-align: center;
+  padding: 0;
+  line-height: 1.6;
+}
+nav {
+  background-color: #f3f3f3;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+}
+.nav {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+.nav li {
+  margin: 0;
+}
+.nav a {
+  display: block;
+  color: #333;
+  padding: 14px 20px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: background 0.3s, color 0.3s;
+}
+.nav a:hover {
+  background-color: #ddd;
+}
+.nav a.active {
+  background-color: #000;
+  color: white;
+  border-bottom: 3px solid #FFD046;
+}
+h1 {
+  font-size: 2.5em;
+  margin-top: 20px;
+}
+h2 {
+  font-size: 1.4em;
+  margin-bottom: 20px;
+  font-weight: normal;
+  color: #FFD046;
+}
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+  padding: 20px;
+}
+.card {
+  background-color: #FFD046;
+  color: black;
+  border-radius: 15px;
+  padding: 20px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.3);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 12px rgba(0,0,0,0.4);
+}
+.image-card img {
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+}
+.student-voice {
+  background-color: black;
+  padding: 40px 20px;
+  margin-top: 40px;
+  color: white;
+  border-radius: 15px;
+  max-width: 900px;
+  margin-left: auto;
+  margin-right: auto;
+}
+.student-voice h2 {
+  font-size: 2em;
+  margin-bottom: 10px;
+}
+@media (max-width: 600px) {
+  h1 {
+    font-size: 2em;
+  }
+  h2 {
+    font-size: 1.2em;
+  }
+  .nav a {
+    padding: 10px;
+  }
+}
